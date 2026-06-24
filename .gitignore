@@ -1,0 +1,28 @@
+# 数据集（太大不上传）
+train_dataset/
+test_dataset/
+train_dataset.zip
+test_dataset.zip
+
+# 模型权重
+*.pt
+*.onnx
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 临时文件
+~$*.doc
+~$*.docx
+runs/
+
+# 提交示例
+submit_example.json
+submission_test.json
+
+# 系统
+Thumbs.db
+.DS_Store

@@ -1,0 +1,44 @@
+{
+  "total_annotations": 22596,
+  "unique_images": 2600,
+  "avg_per_image": 8.69076923076923,
+  "num_classes": 22,
+  "class_distribution": {
+    "Car": 9193,
+    "MotorCyclist": 3552,
+    "Pedestrian": 1809,
+    "Truck": 1631,
+    "HeavyTruck": 1570,
+    "van": 1427,
+    "LargeBus": 1129,
+    "LightTruck": 389,
+    "Pickup": 326,
+    "BiCyclist": 308,
+    "Motorcycle": 295,
+    "TricycleOpenMotor": 280,
+    "EngineTruck": 257,
+    "TricycleClosed": 184,
+    "Machineshop": 79,
+    "Bike": 54,
+    "TricycleOpenHuman": 36,
+    "MediumBus": 24,
+    "OtherCar": 21,
+    "MMcar": 16,
+    "PersonSitting": 14,
+    "CampusBus": 2
+  },
+  "occluded_ratio": 0.19552133120906356,
+  "truncated_ratio": 0.027261462205700124,
+  "box_width_stats": {
+    "mean": 68.06357601239212,
+    "median": 41.39999999999998,
+    "min": 3.199999999999932,
+    "max": 965.5999999999999
+  },
+  "box_height_stats": {
+    "mean": 67.86762115512282,
+    "median": 44.0,
+    "min": 2.900000000000034,
+    "max": 720.0
+  }
+}

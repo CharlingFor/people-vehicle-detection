@@ -1,0 +1,32 @@
+# YOLO数据集配置文件
+path: D:/数据挖掘，人车预测/yolo_dataset  # 数据集根目录
+train: images/train  # 训练集图片路径(相对path)
+val: images/val      # 验证集图片路径(相对path)
+
+# 类别数量
+nc: 22
+
+# 类别名称
+names:
+  0: Pedestrian
+  1: PersonSitting
+  2: BiCyclist
+  3: MotorCyclist
+  4: TricycleOpenHuman
+  5: Car
+  6: van
+  7: Truck
+  8: LightTruck
+  9: HeavyTruck
+  10: EngineTruck
+  11: Pickup
+  12: LargeBus
+  13: MediumBus
+  14: CampusBus
+  15: Motorcycle
+  16: Bike
+  17: TricycleClosed
+  18: TricycleOpenMotor
+  19: Machineshop
+  20: MMcar
+  21: OtherCar

@@ -1,0 +1,21 @@
+# 人车检测项目依赖
+# ============================================
+# 核心依赖
+numpy>=1.21
+matplotlib>=3.5
+Pillow>=9.0
+
+# 深度学习 (PyTorch方案)
+torch>=2.0
+torchvision>=0.15
+ultralytics>=8.0
+
+# 图像处理
+opencv-python>=4.5
+
+# OneFlow框架 (比赛要求)
+# oneflow>=0.9
+
+# 可选: 加速和优化
+# onnx>=1.14
+# onnxruntime>=1.15
